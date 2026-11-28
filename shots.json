@@ -1,0 +1,29 @@
+[
+  {
+    "file": "1-beranda.jpg",
+    "path": "#/",
+    "viewport": { "width": 1280, "height": 1280 },
+    "note": "Cover: beranda, grafik penduduk di hero dan angka utama 2024."
+  },
+  {
+    "file": "2-provinsi.jpg",
+    "path": "#/provinsi",
+    "viewport": { "width": 1280, "height": 1280 },
+    "scrollY": 620,
+    "note": "Peringkat 38 provinsi menurut PDB per kapita, dengan filter wilayah dan pemilih provinsi."
+  },
+  {
+    "file": "3-ekonomi.jpg",
+    "path": "#/ekonomi",
+    "viewport": { "width": 1280, "height": 1280 },
+    "scrollY": 1180,
+    "note": "Struktur PDB, indikator pendukung, dan neraca perdagangan dengan kontrol tahun."
+  },
+  {
+    "file": "4-ponsel.jpg",
+    "path": "#/pendidikan",
+    "viewport": { "width": 390, "height": 844 },
+    "scrollY": 560,
+    "note": "Tampilan ponsel 390 px: kartu KPI, grafik melek huruf, dan kontrol tahun."
+  }
+]
